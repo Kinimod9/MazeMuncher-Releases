@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 38" width="214" height="38" role="img" aria-label="Download latest (.exe)">
+  <defs>
+    <linearGradient id="btnBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2ea043"/>
+      <stop offset="100%" stop-color="#238636"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="213" height="37" rx="8" fill="url(#btnBg)" stroke="#3fb950" stroke-opacity="0.6" stroke-width="1"/>
+  <path d="M26 12v10m0 0l-4-4m4 4l4-4M20 26h12" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="23.5" fill="#ffffff" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Download latest (.exe)</text>
+</svg>
