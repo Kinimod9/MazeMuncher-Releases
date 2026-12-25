@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases/latest/download/MazeMuncher.exe"><img src="./assets/btn-download.svg" alt="Download latest (.exe)" width="214" height="38"></a><br>
-  <sub><a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases/latest/download/MazeMuncher-Windows-x64.zip">Portable (.zip)</a> · <a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases">Alle Releases</a> · <a href="#steuerung-windows">Steuerung</a></sub>
+  <sub><a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases/latest/download/MazeMuncher-Windows-x64.zip">Windows Portable (.zip)</a> · <a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases/latest/download/MazeMuncher-Android.apk"><strong>Android (.apk)</strong></a> · <a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases">Alle Releases</a> · <a href="#steuerung-windows">Steuerung</a></sub>
 </p>
 
 </div>
