@@ -7,7 +7,7 @@
 <img src="./assets/banner.svg" alt="Maze Muncher — Retro-Arcade-Labyrinthspiel für Windows &amp; Android" width="100%">
 
 <p>
-  <a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/Kinimod9/MazeMuncher-Releases?style=flat-square&label=release&labelColor=161b22&color=1f6feb" alt="Aktuelles Release" height="26"></a>&nbsp;&nbsp;<img src="./assets/badge-win.svg" alt="Windows 10 / 11" width="136" height="26">&nbsp;&nbsp;<img src="./assets/badge-android.svg" alt="Android 5.0+" width="116" height="26">&nbsp;&nbsp;<img src="./assets/badge-audio.svg" alt="Synth Retro SFX" width="138" height="26">&nbsp;&nbsp;<a href="LICENSE"><img src="./assets/badge-license.svg" alt="MIT-Lizenz" width="107" height="26"></a>
+  <a href="https://github.com/Kinimod9/MazeMuncher-Releases/releases/latest"><img src="./assets/badge-release.svg" alt="Release v1.0.0" width="88" height="26"></a>&nbsp;&nbsp;<img src="./assets/badge-win.svg" alt="Windows 10 / 11" width="136" height="26">&nbsp;&nbsp;<img src="./assets/badge-android.svg" alt="Android 5.0+" width="116" height="26">&nbsp;&nbsp;<img src="./assets/badge-audio.svg" alt="Synth Audio" width="118" height="26">&nbsp;&nbsp;<a href="LICENSE"><img src="./assets/badge-license.svg" alt="MIT-Lizenz" width="107" height="26"></a>
 </p>
 
 <p>

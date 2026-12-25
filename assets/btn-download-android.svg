@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 40" width="226" height="40" role="img" aria-label="Download Android (.apk)">
   <defs>
     <linearGradient id="apkBtnBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1f6feb"/>
-      <stop offset="100%" stop-color="#1158c7"/>
+      <stop offset="0%" stop-color="#1c2d45"/>
+      <stop offset="100%" stop-color="#142033"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="225" height="39" rx="8" fill="url(#apkBtnBg)" stroke="#58a6ff" stroke-opacity="0.65" stroke-width="1"/>
-  <path d="M24 13v10m0 0l-4-4m4 4l4-4M18 27h12" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="41" y="24.5" fill="#ffffff" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Download Android (.apk)</text>
+  <rect x="0.5" y="0.5" width="225" height="39" rx="8" fill="url(#apkBtnBg)" stroke="#388bfd" stroke-width="1"/>
+  <path d="M24 13v10m0 0l-4-4m4 4l4-4M18 27h12" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="41" y="24.5" fill="#f0f6fc" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Download Android (.apk)</text>
 </svg>
